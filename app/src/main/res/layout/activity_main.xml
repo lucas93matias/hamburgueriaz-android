@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        style="@style/EstiloTexto"
+        android:text="Faça seu pedido!" />
+
+    <EditText
+        android:id="@+id/edit_nome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nome do cliente" />
+
+    <CheckBox
+        android:id="@+id/check_bacon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bacon" />
+
+    <CheckBox
+        android:id="@+id/check_queijo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Queijo" />
+
+    <CheckBox
+        android:id="@+id/check_onion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Onion Rings" />
+
+    <TextView
+        style="@style/EstiloTexto"
+        android:text="Quantidade" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:onClick="subtrair" />
+
+        <TextView
+            android:id="@+id/text_quantidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="20sp"
+            android:layout_marginHorizontal="16dp"/>
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+"
+            android:onClick="somar" />
+    </LinearLayout>
+
+    <TextView
+        style="@style/EstiloTexto"
+        android:text="Resumo do pedido" />
+
+    <TextView
+        android:id="@+id/text_resumo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="R$ 0" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fazer Pedido"
+        android:layout_marginTop="16dp"
+        android:onClick="enviarPedido" />
+
+</LinearLayout>
